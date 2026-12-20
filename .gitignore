@@ -55,3 +55,6 @@ instrucciones/EquipoDC.md
 
 # Respaldos de normalización Step IDs
 .step-id-backup/
+
+# Backups locales de migracion
+.labcontrol-template-backup/
