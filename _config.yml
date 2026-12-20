@@ -27,6 +27,8 @@ exclude:
 logo: /assets/img/neteclogo.png
 favicon: /assets/img/favicon.ico
 
+include:
+  - .well-known
 # ============================================================
 # LAB CONTROL - Sincronización de progreso
 # ============================================================
